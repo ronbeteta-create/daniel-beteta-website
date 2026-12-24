@@ -1,0 +1,10 @@
+{
+  "name": "daniel-beteta-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bilingual author and ministry website for Dr. Daniel Beteta",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check app.js && node --check content.js && node --check server.js && node verify.js"
+  }
+}
